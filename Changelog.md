@@ -1,3 +1,13 @@
+# v1.0.0-alpha.3 (Draft)
+
+## 🎉 New features
+- Revamped JSON schema
+- Fields hidden via conditional rendering will have their validation schema removed
+- Schema now rejects value of fields not specified in schema / conditionally hidden with a validation error
+
+## 🐞 Bug fixes
+- Fixed bug with not generating validation schema from nested fields
+
 # v1.0.0-alpha.2
 
 ## 🎉 New features
