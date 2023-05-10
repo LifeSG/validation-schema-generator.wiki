@@ -1,3 +1,13 @@
+# v1.0.0-alpha.4 (Draft)
+
+## 🎉 New features
+- Support for unit number field
+- Support for reset button
+- Contact number
+  - Updated Singapore contact number validation
+  - Ability to validate based on specific country
+
+
 # v1.0.0-alpha.3
 
 ## 🎉 New features
