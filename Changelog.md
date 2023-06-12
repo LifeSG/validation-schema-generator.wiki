@@ -2,6 +2,8 @@
 
 ## 🎉 New features
 - `equalsField` rule
+- Support for image-upload field
+- Support for switch field
 
 # v1.0.0-alpha.4
 
