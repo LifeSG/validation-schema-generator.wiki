@@ -4,6 +4,7 @@
 - `equalsField` rule
 - Support for image-upload field
 - Support for switch field
+- New `overrides` key as a dedicated key to apply field schema properties on-the-fly over the schema without modifying `sections`
 
 # v1.0.0-alpha.4
 
