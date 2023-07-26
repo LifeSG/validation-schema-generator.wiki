@@ -1,4 +1,4 @@
-# v1.0.0-alpha.5 (Draft)
+# v1.0.0-alpha.5
 
 ## 🎉 New features
 - `equalsField` rule
