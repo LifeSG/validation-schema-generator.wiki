@@ -1,3 +1,8 @@
+# v1.0.0-alpha.6 (Draft)
+
+## 🎉 New features
+-  New `excludedDates` rule for date field
+
 # v1.0.0-alpha.5
 
 ## 🎉 New features
