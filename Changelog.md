@@ -1,3 +1,13 @@
+# v1.0.0 (Draft)
+
+## 🎉 New features
+- Newly supported fields
+  - `date-range-field`
+  - `nested-multi-select`
+
+## 🐞 Bug fixes
+- Validation schema is no longer retained for deeply nested conditionally hidden fields
+
 # v1.0.0-alpha.6
 
 ## 🎉 New features
