@@ -1,12 +1,15 @@
 # v1.0.0 (Draft)
 
 ## 🎉 New features
-- Newly supported fields
+- Newly supported uiType
   - `date-range-field`
+  - `divider`
+  - `grid`
   - `nested-multi-select`
 
 ## 🐞 Bug fixes
 - Validation schema is no longer retained for deeply nested conditionally hidden fields
+- Skip contact field international validation if it is not specified
 
 # v1.0.0-alpha.6
 
