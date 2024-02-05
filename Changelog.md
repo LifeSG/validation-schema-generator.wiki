@@ -1,3 +1,13 @@
+# v1.0.1 (Draft)
+
+## 🎉 New features
+- Newly supported uiType
+  - `histogram-slider`
+  - `slider`
+
+## 🐞 Bug fixes
+- Conditional validation no longer throws cyclic dependency error in fields that refer to each other
+
 # v1.0.0
 
 ## 🎉 New features
