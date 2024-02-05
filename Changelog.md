@@ -1,4 +1,4 @@
-# v1.0.1 (Draft)
+# v1.1.0 (Draft)
 
 ## 🎉 New features
 - Newly supported uiType
