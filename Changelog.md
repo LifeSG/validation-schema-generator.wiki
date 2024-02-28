@@ -2,8 +2,11 @@
 
 ## 🎉 New features
 - Newly supported uiType
+  - `file-upload`
   - `histogram-slider`
   - `slider`
+  - `masked-field`
+- Nested conditional validation
 
 ## 🐞 Bug fixes
 - Conditional validation no longer throws cyclic dependency error in fields that refer to each other
