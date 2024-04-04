@@ -1,3 +1,9 @@
+# v1.1.1 (Draft)
+
+## 🐞 Bug fixes
+- Validation is no longer applied to conditionally hidden nested options in checkbox and radio fields
+- Support for conditional rendering based on switch field
+
 # v1.1.0
 
 ## 🎉 New features
