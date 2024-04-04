@@ -1,4 +1,4 @@
-# v1.1.1 (Draft)
+# v1.1.1
 
 ## 🐞 Bug fixes
 - Validation is no longer applied to conditionally hidden nested options in checkbox and radio fields
