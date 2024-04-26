@@ -1,3 +1,8 @@
+# v1.1.2 (Draft)
+
+## 🎉 New features
+- New `shown` conditional rendering rule
+
 # v1.1.1
 
 ## 🐞 Bug fixes
