@@ -1,3 +1,11 @@
+# v1.2.0
+
+## 🎉 New features
+- Support for new components
+  - `accordion`
+  - `e-signature-field`
+  - `range-select`
+
 # v1.1.2
 
 ## 🎉 New features
