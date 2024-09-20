@@ -1,3 +1,9 @@
+# v1.3.0
+## 🎉 New features
+- Support for new components
+  - `array-field`
+  - `hidden-field`
+
 # v1.2.0
 
 ## 🎉 New features
