@@ -1,3 +1,11 @@
+# v1.3.1
+## 🎉 New features
+- New `withinDays` and `beyondDays` validation for `date-field`
+- New `withinDays` and `beyondDays` conditional rendering conditions
+
+## 🐞 Bug fixes
+- `file-upload` no longer erroneously reject non-image file type when the file type is specified in the validation
+
 # v1.3.0
 ## 🎉 New features
 - Support for new components
