@@ -1,3 +1,11 @@
+# v1.3.2
+## 🎉 New features
+- Add `inclusive` flag for `withinDays` validation and conditional rendering rule
+
+## 🐞 Bug fixes
+- Fix `validation` and conditional rendering failing for the last date in `withinDays`
+- Exclude past/future dates for `beyondDays`
+
 # v1.3.1
 ## 🎉 New features
 - New `withinDays` and `beyondDays` validation for `date-field`
