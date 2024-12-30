@@ -3,7 +3,7 @@
 - Add `inclusive` flag for `withinDays` validation and conditional rendering rule
 
 ## 🐞 Bug fixes
-- Fix `validation` and conditional rendering failing for the last date in `withinDays`
+- Fix validation and conditional rendering failing for the last date in `withinDays`
 - Exclude past/future dates for `beyondDays`
 
 # v1.3.1
