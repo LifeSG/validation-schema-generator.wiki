@@ -1,3 +1,13 @@
+# v1.3.3
+## 🎉 New features
+- Ability to set `hidden-field` value from schema to make the field uneditable
+- New `notMatches` rule to validate if value does not match a given regex
+- New `notEqualsField` rule to validate if value does not equal another field
+
+## 🐞 Bug fixes
+- `array-field`: use referenceKey instead of uiType to match Frontend Engine
+- Ensure `beyondDays` conditional rendering rule is applied
+
 # v1.3.2
 ## 🎉 New features
 - Add `inclusive` flag for `withinDays` validation and conditional rendering rule
