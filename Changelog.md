@@ -1,3 +1,10 @@
+# v1.3.4
+## 🎉 New features
+- New `uen` validation
+
+## 🐞 Bug fixes
+- Fix validation failure when rule is not available on Yup schema
+
 # v1.3.3
 ## 🎉 New features
 - Ability to set `hidden-field` value from schema to make the field uneditable
