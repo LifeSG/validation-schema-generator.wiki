@@ -1,3 +1,7 @@
+# v1.3.5
+## 🐞 Bug fixes
+- Skip `uinfin` and `uen` validation if empty
+
 # v1.3.4
 ## 🎉 New features
 - New `uen` validation
