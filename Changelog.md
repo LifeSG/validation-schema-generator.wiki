@@ -1,3 +1,9 @@
+# 1.3.6
+## 🐞 Bug fixes
+- `date-range-field` skip non-required validations if value is empty / incomplete
+- Apply required rule check only if flag is true in `date-range-field` and `histogram-slider` 
+
+
 # v1.3.5
 ## 🐞 Bug fixes
 - Skip `uinfin` and `uen` validation if empty
