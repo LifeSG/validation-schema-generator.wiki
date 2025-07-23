@@ -1,9 +1,9 @@
-# 1.3.7
+# v1.3.7
 ## 🐞 Bug fixes
 - contact-field's defaultValue now accepts phone numbers without spacing
 
 
-# 1.3.6
+# v1.3.6
 ## 🐞 Bug fixes
 - `date-range-field` skip non-required validations if value is empty / incomplete
 - Apply required rule check only if flag is true in `date-range-field` and `histogram-slider` 
