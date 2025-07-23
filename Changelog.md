@@ -1,3 +1,8 @@
+# 1.3.7
+## 🐞 Bug fixes
+- contact-field's defaultValue now accepts phone numbers without spacing
+
+
 # 1.3.6
 ## 🐞 Bug fixes
 - `date-range-field` skip non-required validations if value is empty / incomplete
