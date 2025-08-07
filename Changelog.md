@@ -1,3 +1,7 @@
+# v1.3.8
+## 🐞 Bug fixes
+- Update `array-field` typing to include all schema types
+
 # v1.3.7
 ## 🐞 Bug fixes
 - contact-field's defaultValue now accepts phone numbers without spacing
