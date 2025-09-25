@@ -1,6 +1,8 @@
 # v1.3.8
 ## 🐞 Bug fixes
 - Update `array-field` typing to include all schema types
+- `file-upload`'s `fileUrl` is no longer mandatory
+- Missing children in submitted values no longer cause an unhandled error 
 
 # v1.3.7
 ## 🐞 Bug fixes
