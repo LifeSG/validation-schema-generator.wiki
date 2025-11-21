@@ -1,3 +1,7 @@
+# v1.3.9
+## 🐞 Bug fixes
+- Fixed occasion invalid async validation in `array-field` with `showIf`
+
 # v1.3.8
 ## 🐞 Bug fixes
 - Update `array-field` typing to include all schema types
