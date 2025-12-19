@@ -3,12 +3,12 @@
 - Add `noWhitespaceOnly` validation rule to enforce that string inputs contain at least one character other than whitespace
 
 ## 🐞 Bug fixes
-- Allow empty string to pass for `matches` rule
 - Fix rules `min`, `max`, `lessThan`, and `moreThan` to work for non-positive cases
 
 # v1.3.9
 ## 🐞 Bug fixes
 - Fixed occasion invalid async validation in `array-field` with `showIf`
+- Allow empty string to pass for `matches` rule
 
 # v1.3.8
 ## 🐞 Bug fixes
