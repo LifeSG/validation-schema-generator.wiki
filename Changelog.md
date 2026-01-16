@@ -1,7 +1,7 @@
 # v1.3.11
 ## 🎉 New features
-- New whitespace validation rule to replace noWhitespaceOnly rule and comes with noLeadingOrTrailingWhitespace option
-- Note: noWhitespaceOnly rule is deprecated
+- New whitespace validation rule to replace `noWhitespaceOnly` rule and comes with `noLeadingOrTrailingWhitespace` option
+- Note: `noWhitespaceOnly` rule is deprecated
 
 # v1.3.10
 ## 🎉 New features
