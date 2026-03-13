@@ -1,3 +1,9 @@
+# v1.3.12
+## 🎉 New features
+- Add `strictFileExt` validation for file-upload to check that uploaded filenames have extensions matching accepted fileTypes in `fileType` validation
+- [WARNING] remove auto addition of 'JPEG' in default `fileType` errorMessage if `JPG` is included in args
+
+
 # v1.3.11
 ## 🎉 New features
 - New whitespace validation rule to replace `noWhitespaceOnly` rule and comes with `noLeadingOrTrailingWhitespace` option
