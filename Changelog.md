@@ -1,3 +1,8 @@
+# v1.3.13
+## 🎉 New features
+- `matches` validation validates file names in `image-upload`
+- `unique` validation to prevent duplicate values in child fields of `array-field`
+
 # v1.3.12
 ## 🎉 New features
 - Add `strictFileExt` validation for file-upload to check that uploaded filenames have extensions matching accepted fileTypes in `fileType` validation
