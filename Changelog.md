@@ -1,3 +1,8 @@
+# v1.3.14
+## 🎉 New features
+- Conditional validation support for `date-range-field`
+- New `htmlSafe` validation rule
+
 # v1.3.13
 ## 🎉 New features
 - `matches` validation validates file names in `image-upload`
