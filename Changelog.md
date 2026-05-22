@@ -2,6 +2,7 @@
 ## 🎉 New features
 - Conditional validation support for `date-range-field`
 - New `htmlSafe` validation rule
+- New `decimal` validation for `numeric-field`
 
 # v1.3.13
 ## 🎉 New features
