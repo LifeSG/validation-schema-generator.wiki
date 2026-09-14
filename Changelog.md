@@ -1,3 +1,6 @@
+# v1.3.15
+- Patch vulnerabilities
+
 # v1.3.14
 ## 🎉 New features
 - Conditional validation support for `date-range-field`
