@@ -1,5 +1,10 @@
 # v1.3.15
-- Patch vulnerabilities
+## 🐞 Bug fixes
+- Added safeguards around regex-based validation to bound worst-case input handling
+- Improved error handling for malformed or unexpected input during validation
+- Optimised an inefficient validation check for large inputs
+- Added limits to prevent excessive resource usage during file/image validation
+- Added bounds on recursive schema processing
 
 # v1.3.14
 ## 🎉 New features
